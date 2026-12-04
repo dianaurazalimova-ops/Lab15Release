@@ -1,0 +1,26 @@
+# Android / Gradle
+.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+*.iml
+*.log
+# Confidential signing material вЂ” NEVER commit
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+# Generated signing outputs
+app/release/
+# Android
+.gradle/
+.idea/
+**/build/
+local.properties
+
+# Секретные ключи и подпись
+*.jks
+*.keystore
+keystore.properties

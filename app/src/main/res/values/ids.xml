@@ -1,0 +1,9 @@
+<resources>
+    <item type="id" name="measurement_input" />
+    <item type="id" name="measurement_add" />
+    <item type="id" name="measurement_list" />
+    <item type="id" name="measurement_stats" />
+    <item type="id" name="todo_input" />
+    <item type="id" name="todo_add" />
+    <item type="id" name="todo_list" />
+</resources>

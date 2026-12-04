@@ -1,0 +1,10 @@
+показатель,значение,единица,источник,статус
+Размер debug APK,,байт,app/build/outputs/apk/debug/app-debug.apk,нужен запуск
+Размер release APK,,байт,app/build/outputs/apk/release/,нужна сборка и подпись
+Размер release AAB,,байт,app/build/outputs/bundle/release/,нужна сборка и подпись
+Activity экземпляров после 10 поворотов,,шт.,Memory Profiler / heap dump,нужно измерение
+CPU наиболее затратный метод,,,CPU Profiler,нужно измерение
+Network bytes (если есть),,байт,Network Profiler,нужно измерение
+Подписанный APK установлен,,да/нет,Pixel 7,нужна проверка
+Тесты unit,,пройдено/всего,Android Studio Test Results,нужен повторный запуск релиза
+Тесты Android DAO+UI,,пройдено/всего,Android Studio Test Results,нужен повторный запуск релиза
